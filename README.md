@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+I am a final-year B.Tech CSBS (Computer Science & Business Systems) student at the Academy of Technology, passionate about turning large, messy datasets into actionable insights through code. My core strength lies in software development and data-driven problem solving, where I combine strong programming fundamentals with foundational machine learning to build practical, real-world solutions.<br><br>I have strong proficiency in:<br><br><br>Python, C++, Java, C<br>SQL, HTML<br>Node.js, Express.js, MongoDB<br>Git & GitHub<br><br><br>I enjoy applying data structures, algorithms, and analytical thinking to build solutions that solve genuine problems — from crop prediction systems to full-stack web applications.<br><br><br>🎓 Currently<br><br>I've just completed my final semester exams for my B.Tech in CSBS at Academy of Technology, and I'm now actively seeking Software Engineering Internship opportunities where I can apply my technical and analytical skills to real business problems.<br><br>🌾 Featured Project: Adaptive Lemuria-Based Crop Recommendation System<br><br>My final year project tackles a real agricultural challenge — helping farmers make informed crop choices using data-driven methods.<br><br>🔹 Key Highlights:<br><br><br>Designed an approach to future crop prediction using data mining mechanisms, analyzing environmental and soil parameters to recommend optimal crops<br>Built the system architecture end-to-end, including:<br><br>Data collection and preprocessing pipeline<br>Model design and recommendation logic<br>System and database design documentation<br><br><br><br>Structured the full academic report — from system design to appendices and citation mapping — following rigorous documentation standards<br>Focused on making the recommendation approach adaptive, so it responds to varying regional and seasonal data rather than relying on a single static model<br><br><br>This project reflects my broader interest in using data mining and applied ML to solve tangible, real-world problems.<br><br><br>🎯 Philosophy<br><br><br>Driven by curiosity, discipline, and a passion for solving real problems through code, I aim to grow as a software developer who bridges technical rigor with practical, data-driven impact.Projects<br><br>🌾 Adaptive Lemuria-Based Crop Recommendation System<br><br>Final Year Project — Data Mining / Machine Learning<br>An approach to future crop prediction using data mining mechanisms, recommending optimal crops based on environmental and soil data.✅ Team Task Manager Pro<br><br>Full-Stack Web Application<br>A full-stack team task management app built with Node.js, Express, MongoDB Atlas, and React — deployed on Railway and Vercel.<br>🔗 GitHub Repo📜 Trainings & Certifications<br><br><br>Deloitte Australia Data Analytics Job Simulation (Forage) — August 2025<br>Data Analysis with Python (DA0101EN, IBM)<br>Data Science (TalentNext, Wipro)<br>Data Structures & Algorithms in C/C++ (Udemy)<br>Software Architecture (Udemy)
 
-<!--
-**bika-a/bika-a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Ambika Das Mondal) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Ambika Das Mondal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ambikadasmondal752@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=bika-a&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=bika-a&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=bika-a&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=bika-a&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
